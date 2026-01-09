@@ -1,0 +1,32 @@
+body{ 
+    font-family: Arial;
+    background-color: tomato; 
+    display: block;
+    margin: auto;
+}
+#cim{
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: normal;
+    font-size: 30pt;
+    background-color: salmon;
+    margin-top: 30px;
+}
+footer{
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 13px;
+    background-color: salmon;
+}
+.kozep{
+    display: block;
+margin: auto;
+}
+.cimek{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight:normal;
+}
+div{
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
